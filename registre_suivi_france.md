@@ -22,3 +22,5 @@
 | **2026-12-05** | Université Paris-Saclay | Mission Handicap Personnels (`Claire Crinon`) | Courriel officiel (`personnel.handicap@universite-paris-saclay.fr`, `claire.crinon@universite-paris-saclay.fr`) | Envoyé (05h49 EST) |
 | **2026-12-05** | Travail & Partage (Paris 13e) | Entreprise adaptée & Inclusion professionnelle | Courriel officiel (`contact@travail-partage.org`) | Envoyé (05h53 EST) |
 | **2026-12-05** | MDPH de Paris | Maison départementale des personnes handicapées | Courriel officiel (`contact@mdph.paris.fr`) | Envoyé (06h02 EST) |
+
+| **2026-12-05** | APF France handicap | Relations internationales / ONU & Délégation de Paris | Courriel officiel (`farbod.khansari@apf.asso.fr`, `dd.75@apf.asso.fr`) | Envoyé (04h39 EST) + Liens (13h53 EST) ; retour prévu le 07/12 |
