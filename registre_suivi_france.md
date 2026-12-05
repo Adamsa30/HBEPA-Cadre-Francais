@@ -1,10 +1,10 @@
 # Registre de Suivi des Démarches Institutionnelles — France (HBEPA)
 
 **Architecte principale :** Anna Rashae Adamina  
-**Publication de référence (Zenodo DOI) :** `10.5281/zenodo.24848159` ([https://zenodo.org/records/24848159](https://zenodo.org/records/24848159))  
-**Dépôt francophone (GitHub) :** [https://github.com/Adamsa30/HBEPA-Cadre-Francais](https://github.com/Adamsa30/HBEPA-Cadre-Francais)  
-**Portail officiel :** [https://sites.google.com/view/hbepapolicyframework/home](https://sites.google.com/view/hbepapolicyframework/home)  
-**Pétition publique (Change.org) :** [https://c.org/2cn6QHVvCb](https://c.org/2cn6QHVvCb)  
+**Publication de référence (Zenodo DOI) :** `10.5281/zenodo.24848159` ([https://zenodo.org](https://zenodo.org))  
+**Dépôt francophone (GitHub) :** [https://github.com](https://github.com)  
+**Portail officiel :** [https://google.com](https://google.com)  
+**Pétition publique (Change.org) :** [https://c.org](https://c.org)  
 
 ## Envois et Communications — Décembre 2026
 
@@ -19,3 +19,6 @@
 | **2026-12-05** | Collectif Français du Handicap Visuel | Association nationale (Paris 7e) | Courriel officiel (`contact@handicapvisuel.fr`) | Envoyé (04h51 EST) |
 | **2026-12-05** | Agefiph | Partenariats & Relations institutionnelles (`75 Paris`) | Formulaire officiel (`agefiph.fr`, dossier `f5fe586421` + PDF joint) | Confirmé (05h20 EST / 11h19 Paris) |
 | **2026-12-05** | Unapei | Unapei & Entreprises, Accueil public & URAPEI Île-de-France | Courriel officiel (`unapeietentreprises@unapei.org`, `public@unapei.org`, `eric.beasse@urapei-idf.org`) | Envoyé (05h30 EST) |
+| **2026-12-05** | Université Paris-Saclay | Mission Handicap Personnels (`Claire Crinon`) | Courriel officiel (`personnel.handicap@universite-paris-saclay.fr`, `claire.crinon@universite-paris-saclay.fr`) | Envoyé (05h49 EST) |
+| **2026-12-05** | Travail & Partage (Paris 13e) | Entreprise adaptée & Inclusion professionnelle | Courriel officiel (`contact@travail-partage.org`) | Envoyé (05h53 EST) |
+| **2026-12-05** | MDPH de Paris | Maison départementale des personnes handicapées | Courriel officiel (`contact@mdph.paris.fr`) | Envoyé (06h02 EST) |
