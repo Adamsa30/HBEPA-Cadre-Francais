@@ -9,6 +9,7 @@ Cadre politique ouvert, proposition législative et architecture de référence 
 * **Suite complète de gouvernance v6.0 (Zenodo DOI) :** [https://zenodo.org/records/24278485](https://zenodo.org/records/24278485)
 * **Formulaire législatif et projet de loi (Zenodo DOI) :** [https://zenodo.org/records/24777602](https://zenodo.org/records/24777602)
 * **Portail principal du projet :** [HBEPA Policy Framework](https://sites.google.com/view/hbepapolicyframework/home)
+* **Pétition publique pour une étude législative (Change.org) :** [Signer sur https://c.org/2cn6QHVvCb](https://c.org/2cn6QHVvCb)
 
 ## Architecture de Contrôle Opérationnel à Trois Portes
 
