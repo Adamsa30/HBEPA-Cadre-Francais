@@ -12,3 +12,4 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **2026-12-04** | Zenodo (Pôle HBEPA Francophonie) | Dépôt d'archive ouverte (`Version 1.0.0.0`) | Publication DOI (`10.5281/zenodo.24848159`) | Publié et indexé (OpenAIRE) |
 | **2026-12-05** | Assemblée nationale (France) | Secrétariat de commission & Accueil général | Courriel officiel (`culture.social.sec@assemblee-nationale.fr`, `infos@assemblee-nationale.fr`) | Envoyé (02h10 EST) |
+| **2026-12-05** | Sénat (France) | Commission des affaires sociales (Droit du travail & Handicap) | Courriel officiel (`d.bonnet@senat.fr`, `z.gelin@senat.fr`, `s.naveau@senat.fr`, `c.chaffard-leonardi@senat.fr`, `cellule-internet@senat.fr`) | Envoyé (02h21 EST) |
