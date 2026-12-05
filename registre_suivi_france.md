@@ -1,10 +1,10 @@
 # Registre de Suivi des Démarches Institutionnelles — France (HBEPA)
 
 **Architecte principale :** Anna Rashae Adamina  
-**Publication de référence (Zenodo DOI) :** `10.5281/zenodo.24848159` ([https://zenodo.org](https://zenodo.org))  
-**Dépôt francophone (GitHub) :** [https://github.com](https://github.com)  
-**Portail officiel :** [https://google.com](https://google.com)  
-**Pétition publique (Change.org) :** [https://c.org](https://c.org)  
+**Publication de référence (Zenodo DOI) :** `10.5281/zenodo.24848159` ([https://zenodo.org/records/24848159](https://zenodo.org/records/24848159))  
+**Dépôt francophone (GitHub) :** [https://github.com/Adamsa30/HBEPA-Cadre-Francais](https://github.com/Adamsa30/HBEPA-Cadre-Francais)  
+**Portail officiel :** [https://sites.google.com/view/hbepapolicyframework/home](https://sites.google.com/view/hbepapolicyframework/home)  
+**Pétition publique (Change.org) :** [https://c.org/2cn6QHVvCb](https://c.org/2cn6QHVvCb)  
 
 ## Envois et Communications — Décembre 2026
 
