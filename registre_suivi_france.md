@@ -17,3 +17,5 @@
 | **2026-12-05** | LADAPT | Siège national & Direction Paris (`LADAPT 75`) | Courriel officiel (`info@ladapt.net`, `direction.ladapt75@ladapt.net`) | Envoyé (04h43 EST) |
 | **2026-12-05** | Droit Pluriel | Accès au droit et handicap (Contact général) | Courriel officiel (`contact@droitpluriel.fr`) | Envoyé (04h48 EST) |
 | **2026-12-05** | Collectif Français du Handicap Visuel | Association nationale (Paris 7e) | Courriel officiel (`contact@handicapvisuel.fr`) | Envoyé (04h51 EST) |
+| **2026-12-05** | Agefiph | Partenariats & Relations institutionnelles (`75 Paris`) | Formulaire officiel (`agefiph.fr`, dossier `f5fe586421` + PDF joint) | Confirmé (05h20 EST / 11h19 Paris) |
+| **2026-12-05** | Unapei | Unapei & Entreprises, Accueil public & URAPEI Île-de-France | Courriel officiel (`unapeietentreprises@unapei.org`, `public@unapei.org`, `eric.beasse@urapei-idf.org`) | Envoyé (05h30 EST) |
