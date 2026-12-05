@@ -4,10 +4,10 @@ Cadre politique ouvert, proposition législative et architecture de référence 
 
 ## Publications et Ressources Principales
 
-* **Pôle de recherche Zenodo (Francophonie) :** [https://zenodo.org](https://zenodo.org/records/24848159)
+* **Pôle de recherche Zenodo (Francophonie) :** [https://zenodo.org/records/24848159](https://zenodo.org/records/24848159)
 * **Dépôt principal et architecture technique (Anglais) :** [Adamsa30/HBEPA-Framework](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
-* **Suite complète de gouvernance v6.0 (Zenodo DOI) :** [https://doi.org](https://zenodo.org/records/24278485)
-* **Formulaire législatif et projet de loi (Zenodo DOI) :** [https://doi.org](https://zenodo.org/records/24777602)
+* **Suite complète de gouvernance v6.0 (Zenodo DOI) :** [https://zenodo.org/records/24278485](https://zenodo.org/records/24278485)
+* **Formulaire législatif et projet de loi (Zenodo DOI) :** [https://zenodo.org/records/24777602](https://zenodo.org/records/24777602)
 * **Portail principal du projet :** [HBEPA Policy Framework](https://sites.google.com/view/hbepapolicyframework/home)
 
 ## Architecture de Contrôle Opérationnel à Trois Portes
