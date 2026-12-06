@@ -485,3 +485,40 @@ if __name__ == "__main__":
     dossier = DossierClinique(
         identifiant_salarie=emp_id,
         affection_admissible=True,
+
+        resume_limitations_fonctionnelles="Limitations sévères liées aux tâches et déficit systémique de transport.",
+        duree_prevue_jours=90,
+        certification_professionnelle_verifiee=True,
+        education_conduite_suivie=False,
+    )
+    resultat_med = orchestrateur.porte_medicale.evaluer_dossier(dossier)
+    print(f"[Porte 1] Décision binaire : {resultat_med.value}")
+
+    # Porte 2 : Autorisation de conformité RH (période de 30/60/90 jours)
+    profil = orchestrateur.porte_autorisation.autoriser_amenagement(
+        identifiant_salarie=emp_id,
+        heure_debut_approuvee="09:00",
+        heure_fin_approuvee="17:00",
+        jours_ouvres_approuves=["Lun", "Mar", "Mer", "Jeu", "Ven"],
+        fuseau_horaire="America/Indiana/Indianapolis",
+        intervalle_evaluation_jours=90,
+        date_effet="2026-12-07",
+        date_reexamen="2027-03-07",
+    )
+    print(f"[Porte 2] Statut du profil : {profil.statut.value}")
+
+    # Porte 3 : Authentification VPN + MFA et pointage électronique
+    id_vpn = orchestrateur.porte_securite_pointage.authentifier_session_vpn(emp_id, mfa_verifie=True)
+    releve = orchestrateur.porte_securite_pointage.pointer_arrivee(emp_id, "2026-12-07")
+    orchestrateur.porte_securite_pointage.pointer_depart(releve.id_releve, heures_calculees=8.0)
+    print(f"[Porte 3] Relevé {releve.id_releve} enregistré sous VPN {id_vpn} ({releve.classification.value})")
+
+    # Porte 4 : Génération du lot isolé de paie
+    lot_paie = orchestrateur.porte_paie.generer_lot_paie(emp_id, periode_paie="2026-12-01_au_2026-12-15")
+    print(f"[Porte 4] Lot de paie : {json.dumps(lot_paie, indent=2, ensure_ascii=False)}")
+
+    # Vérification de l'intégrité du journal d'audit inviolable
+    print(
+        f"[Audit] Intégrité de la chaîne vérifiée : {orchestrateur.journal_audit.verifier_integrite()} "
+        f"({len(orchestrateur.journal_audit.evenements)} événements)"
+    )
