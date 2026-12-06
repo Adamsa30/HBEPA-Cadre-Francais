@@ -67,3 +67,36 @@
 * **Section 2 — Calendrier des événements et corrections :** Tableau consignant `Date` | `Événement système enregistré` | `Heure réelle demandée` | `Code temps (HBEPA-PRES)` | `Motif / Anomalie technique` (les événements d'origine demeurent conservés dans le journal d'audit immuable).
 * **Section 3 — Explication du litige et attestation d'absence de faux travail :** Exposé de l'écart ; le participant certifie que les heures demandées reflètent sa présence authentifiée à distance durant les plages approuvées et ne revendiquent aucune production non accomplie.
 * **Sections 4 à 6 — Audit administratif, décision et signatures :**
+  * *Vérifications d'audit :* Accès en lecture seule aux relevés fourni (`Section 3.9(1)`) ; journaux IdP/MFA et tunnels VPN recoupés ; règles d'heures supplémentaires vérifiées.
+  * *Décision :* `[ ] Approuvé intégralement` | `[ ] Approuvé avec modification` | `[ ] Refusé (Explication écrite fournie)` | Total heures nettes ajustées (`HBEPA-PRES`) | Identifiant du journal immuable et lot de paie `#`.
+  * *Signatures :* Administrateur sécurité réseau | Directeur conformité RH | Spécialiste paie | Accusé de réception de l'explication écrite par le participant.
+
+---
+
+## Formulaire `HBEPA-404` : Validation Médicale et Certification Clinique Minimale
+
+* **Directive de confidentialité :** Strictement isolé au sein de la santé au travail ; ne jamais joindre de dossiers médicaux complets, de diagnostics sans rapport ni d'antécédents familiaux ; ne jamais transmettre aux supérieurs hiérarchiques ni à la paie.
+* **Section 1 — Autorisation limitée du demandeur :** Nom du demandeur | Matricule / Date de naissance | Type de demande (`[ ] Évaluation initiale` | `[ ] Recertification 30/60/90 jours` | `[ ] Changement substantiel`) | Signature de consentement limité et date.
+* **Section 2 — Certification minimale du professionnel de santé :**
+  1. *Affection admissible :* Affection physique, psychique ou neurologique limitant substantiellement les tâches habituelles de production ou les trajets domicile-travail (`[ ] Oui` | `[ ] Non` | `[ ] Impossible à déterminer`).
+  2. *Domaines de limitation fonctionnelle :* `[ ] Exécution des tâches assignées` (incapacité d'accomplir les tâches ordinaires soumises à quotas) | `[ ] Obstacle de transport / déplacement` (incapacité médicale de conduire en sécurité ou d'emprunter les transports classiques) | `[ ] Capacité de présence à distance` (aptitude clinique à maintenir une connexion électronique planifiée depuis le domicile).
+  3. *Description fonctionnelle synthétique et durée prévisible :* Restrictions professionnelles/de déplacement uniquement ; `[ ] Temporaire (___ jours)` | `[ ] Long terme / Continu` | `[ ] Indéterminée (Réexamen périodique)`.
+* **Section 3 — Attestation du professionnel de santé agréé :** Nom et titres du clinicien (`MD, DO, NP, PA, PhD, LCSW`) | Spécialité et numéro d'inscription | Établissement et téléphone | Signature et date.
+* **Sections 4 à 6 — Vérification optionnelle d'éducation à la conduite, routage binaire et journal de confidentialité :**
+  * *Vérification complémentaire :* Relevé d'études secondaires examiné (`[ ] Aucune formation conduite` | `[ ] Suivie` | `[ ] Dispensé / Sans objet`) ; Permis de conduire / mobilité (`[ ] Vérifié` | `[ ] Non applicable`).
+  * *Décision binaire limitée transmise aux RH :* `[ ] ADMISSIBLE` | `[ ] INFORMATIONS SUPPLÉMENTAIRES REQUISES` | `[ ] NON ADMISSIBLE` | Période de validation approuvée et intervalle de contrôle (`30/60/90 jours`) | Restrictions opérationnelles non diagnostiques uniquement.
+  * *Exécution et journal de coffre-fort :* Signature du Référent santé au travail et date | Identifiant du coffre-fort isolé et horodatage de transmission.
+
+---
+
+## Formulaire `HBEPA-505` : Addenda de Compétence Juridictionnelle et de Conformité Étatique
+
+* **Section 1 — Accord de référence et désignation de la juridiction :** Nom de l'employeur | Nom du participant | Réf. accord `HBEPA-101` | État/Comté principal de travail à domicile | Choix de la voie (`[ ] Voie A : État de l'Indiana` | `[ ] Voie B : Autre juridiction américaine`).
+* **Section 2 — Voie A : Dispositions statutaires spécifiques à l'État de l'Indiana :**
+  1. *Paiement et réclamations de salaires (`Ind. Code § 22-2-5` et `§ 22-2-9`) :* Rémunération `HBEPA-PRES` versée aux échéances habituelles de paie ; régularisations `Formulaire HBEPA-303` versées au plus tard lors de la paie suivante.
+  2. *Salaire minimum et heures supplémentaires (`Ind. Code § 22-2-2`) :* Rémunération au moins égale au salaire minimum fédéral ou de l'Indiana (`Ind. Code § 22-2-2-4`), avec heures supplémentaires non exemptées préautorisées majorées à `1,5x` au-delà de 40 h/semaine.
+  3. *Droits civils (`Ind. Code § 22-9-1`) :* S'applique sans renonciation aux droits prévus par l'*Indiana Civil Rights Law* ou aux obligations d'aménagement interactif de l'ADA.
+  4. *Préservation de l'emploi à volonté et règle de non-rupture :* Préserve le régime *at-will* de l'Indiana tout en engageant contractuellement l'employeur à tenir un réexamen interactif humain (`Formulaire HBEPA-202`) avant toute rupture à l'expiration d'un bloc.
+  5. *Compétence territoriale et droit applicable :* Régi par le droit de l'État de l'Indiana ; compétence exclusive des tribunaux étatiques ou fédéraux desservant le comté de `[Nom du comté], Indiana`.
+* **Section 3 — Voie B : Clause d'adaptation multi-États :** État et comté compétents | Loi applicable sur le salaire minimum et les heures supplémentaires | Loi sur le handicap et l'équité en emploi | Règles de paie finale, pauses et remboursement de frais à distance.
+* **Sections 4 et 5 — Fiscalité, accidents du travail, protection des données et signatures :** Retenues fiscales selon l'adresse vérifiée du domicile ; espace de travail à domicile reconnu uniquement pour la présence électronique planifiée au regard des règles d'accidents du travail ; protection au titre des lois étatiques sur la violation de données (`Ind. Code § 24-4.9` le cas échéant) ; signé par le Participant et le Directeur de la conformité RH.
