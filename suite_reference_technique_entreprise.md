@@ -157,3 +157,47 @@ flowchart LR
 | Cryptographic handshake flag confirming a physical FIDO2 security token is acknowledged at the workstation | Webcam or video frames verifying posture, appearance, or home environment |
 | Abstracted state toggles (`Active`, `Idle`, `Paused`) mapped against core available hours | Keystroke logs, mouse pointer paths, or auxiliary monitor application windows |
 | Verification that the system connection complies with internal security rules (`Camera/Mic Fully Disabled`) | Precise GPS coordinates, local Wi-Fi SSID scans, or household network mapping |
+
+### Formulaire de Demande d'Aménagement Raisonnable (Modèle Salarié)
+* **Informations salarié et poste :** Nom complet | Identifiant salarié | Intitulé du poste | Service | Supérieur | Courriel / Téléphone
+* **Catégorie demandée :** `[ ]` Équipement ergonomique/physique | `[ ]` Technologie/Logiciel d'assistance | `[ ]` Horaire aménagé | `[ ]` Télétravail / Aménagement à domicile | `[ ]` Modification des locaux | `[ ]` Adaptation de politique / HBEPA
+* **Justification et proposition :**
+  1. Identifier les fonctions ou activités professionnelles nécessitant un aménagement.
+  2. Décrire l'aménagement, le changement d'organisation ou l'outil proposé.
+  3. Expliquer comment cette adaptation permet de préserver l'emploi ou d'exercer les fonctions essentielles.
+* **Justificatifs et engagement :**
+  * Certificat médical joint attestant les limitations fonctionnelles.
+  * Accord sur le processus interactif accepté (Signature du salarié et date).
+
+---
+
+## Module 7 : Manuel des Opérations Techniques et Cadre de Formation (`TOM-2026-v1.4`)
+
+| Module système | Propriétaire principal | Fonction critique | Seuil SLA |
+| :--- | :--- | :--- | :--- |
+| **Gestion des identités** | IT Entreprise | Synchronisation OAuth2 et Active Directory | Disponibilité `99,99 %` |
+| **Provisionnement RH** | Opérations RH | Intégration des dossiers salariés et départs | Synchronisation `< 2 heures` |
+| **Terminaux sécurisés** | IT Entreprise | Configuration MDM et effacement à distance | Réponse immédiate |
+
+* **Guide séquentiel des opérations :**
+  * **Étape 3.1 (Initialisation) :** Lancer le moteur principal depuis la console (`sys-init --prod`) après validation par le nœud d'identité IT.
+  * **Étape 3.2 (Revue de gouvernance) :** Acheminer les métadonnées automatisées vers la conformité RH avant d'activer les profils opérationnels.
+  * **Étape 3.3 (Audit final) :** Archiver les journaux d'exécution dans un stockage immuable et diffuser les indicateurs de contrôle.
+* **Scripts d'animation :** L'**animateur IT** présente le provisionnement sans intervention manuelle ; l'**animateur RH** vérifie la conformité aux règles régionales de confidentialité avant activation.
+
+---
+
+## Module 8 : Interface SIRH — Statut de Présence Authentifiée
+
+* **Piliers fondamentaux de confidentialité dès la conception :**
+  * **Zéro surveillance environnementale :** Aucun flux vidéo, accès microphone, partage d'écran ni capture webcam.
+  * **Vérification cryptographique :** La présence physique est validée localement via clés matérielles (`FIDO2`) et transmise sous forme de balise binaire.
+  * **État abstrait :** Les statuts indiquent uniquement la disponibilité (`AUTHENTIFIÉ`, `ABSENT / INACTIF`, `HORS LIGNE`) sans comptage de frappes clavier ni télémétrie domestique.
+
+### Vue d'Audit Spécialiste RH vs. Télémétrie Intentionnellement Masquée
+
+| Ce que voit le spécialiste RH ou le responsable | Ce qui est intentionnellement masqué / omis |
+| :--- | :--- |
+| Indicateur de validation cryptographique confirmant qu'un jeton matériel FIDO2 conforme est reconnu sur le poste | Flux webcam ou images vidéo vérifiant la posture, l'apparence ou l'environnement domestique |
+| États abstraits (`Actif`, `Inactif`, `En pause`) alignés sur les plages horaires convenues | Journaux de frappe clavier, déplacements de souris ou fenêtres ouvertes sur un écran secondaire |
+| Confirmation que la connexion respecte les règles internes de sécurité (`Caméra/Micro désactivés`) | Coordonnées GPS précises, analyse des réseaux Wi-Fi locaux ou cartographie du réseau domestique |
