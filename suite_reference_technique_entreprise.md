@@ -113,3 +113,47 @@ flowchart LR
 ---
 
 ## Module 6 : Modèle Normalisé de Demande d'Aménagement Raisonnable
+
+### Reasonable Accommodation Request Brief (Employee Submission Template)
+* **Employee & Role Info:** Full Name | Employee ID | Job Title | Department/Team | Supervisor | Email/Phone
+* **Category Requested:** `[ ]` Ergonomic/Physical Equipment | `[ ]` Technology/Assistive Software | `[ ]` Modified Work Schedule | `[ ]` Hybrid/Remote Work Layout | `[ ]` Facilities/Structural Modification | `[ ]` Policy Modification / HBEPA
+* **Justification & Proposal:**
+  1. Identify specific job functions or workplace activities requiring accommodation.
+  2. Describe the specific accommodation, layout change, or tool proposed.
+  3. Explain how this modification assists in maintaining employment or performing essential functions.
+* **Documentation & Acknowledgement:**
+  * Supporting medical documentation attached validating functional limitations.
+  * Interactive Process Agreement acknowledged (Employee Signature & Date).
+
+---
+
+## Module 7: Technical Operations Manual & Training Framework (`TOM-2026-v1.4`)
+
+| System Module | Primary Owner | Critical Function | SLA Threshold |
+| :--- | :--- | :--- | :--- |
+| **Identity Management** | Corporate IT | OAuth2 & Active Directory synchronization | `99.99%` Uptime |
+| **Talent Provisioning** | HR Operations | Employee record ingestion & offboarding logs | `< 2 Hour` Sync |
+| **Secure Terminals** | Corporate IT | MDM configuration and remote wiping | Immediate Response |
+
+* **Sequential Operations Playbook:**
+  * **Step 3.1 (Initialization):** Trigger core script engine via management console (`sys-init --prod`) verified through IT Identity Node.
+  * **Step 3.2 (Governance Review):** Route automated metadata output to HR Compliance systems before activating operational user profiles.
+  * **Step 3.3 (Final Auditing):** Archive execution logs into immutable block storage and broadcast confirmation metrics.
+* **Facilitator Scripts:** **IT Facilitator** demonstrates zero-touch provisioning without manual file parsing; **HR Onboarding Facilitator** verifies regional data privacy rules prior to activation.
+
+---
+
+## Module 8: HRIS Interface Framework — Authenticated Presence Status
+
+* **Privacy-by-Design Core Pillars:**
+  * **Zero Environmental Monitoring:** No video feeds, microphone access, desktop screensharing, or webcam snapshots.
+  * **Cryptographic Verification:** Physical presence is validated locally via hardware keys (`FIDO2` tokens) and transmitted as a binary flag.
+  * **Abstracted State:** Statuses display availability (`AUTHENTICATED`, `AWAY (IDLING)`, `OFFLINE`) without keystroke tallies, mouse paths, or room telemetry.
+
+### Granular HR Specialist Audit View vs. Omitted Telemetry
+
+| What the HR Specialist / Manager Sees | What is Intentionally Obfuscated / Omitted |
+| :--- | :--- |
+| Cryptographic handshake flag confirming a physical FIDO2 security token is acknowledged at the workstation | Webcam or video frames verifying posture, appearance, or home environment |
+| Abstracted state toggles (`Active`, `Idle`, `Paused`) mapped against core available hours | Keystroke logs, mouse pointer paths, or auxiliary monitor application windows |
+| Verification that the system connection complies with internal security rules (`Camera/Mic Fully Disabled`) | Precise GPS coordinates, local Wi-Fi SSID scans, or household network mapping |
