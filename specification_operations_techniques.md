@@ -189,3 +189,130 @@ L'évaluateur rend une décision limitée à :
 * `Non admissible` (*Not Eligible*)
 
 L'évaluateur transmet uniquement les informations nécessaires à la décision d'aménagement à l'administrateur des aménagements de l'employeur.
+
+### 4.4 Confidentialité des données du salarié
+La documentation médicale doit être conservée séparément des dossiers ordinaires du personnel et de la paie, avec un accès strictement limité aux personnes autorisées. Chaque accès doit être journalisé. Le supérieur hiérarchique d'un salarié reçoit généralement uniquement les informations relatives à l'aménagement et aux restrictions applicables, et non des détails diagnostiques superflus.
+
+### 4.5 Période de validation
+Chaque approbation doit préciser :
+* La date d'approbation ;
+* La date d'effet ;
+* La date d'expiration ou de réexamen ;
+* L'aménagement approuvé ;
+* Les restrictions applicables ; et
+* Les modalités de réexamen.
+
+Le salarié ne doit pas avoir à soumettre de manière répétée des justificatifs médicaux identiques du seul fait d'un contrôle administratif, sauf si une mise à jour est légitimement nécessaire.
+
+### 4.6 Recertification
+Si la politique autorise une recertification périodique, l'employeur doit préciser les circonstances objectives qui la déclenchent, par exemple :
+* L'expiration de la certification médicale initiale ;
+* Un changement substantiel de situation ;
+* Une demande du salarié portant sur un aménagement matériellement différent ; ou
+* Un réexamen périodique légalement autorisé.
+
+La recertification ne doit jamais servir de moyen de harcèlement ni d'obstacle injustifié au maintien dans l'emploi.
+
+---
+
+## 5. Processus Décisionnel en Trois Portes
+
+Le système complet fonctionne dans l'ordre suivant :
+
+1. **Porte 1 — Validation médicale :** Déterminer si la personne remplit les critères d'admissibilité applicables. *(Résultat : `Approuvé` / `Informations supplémentaires` / `Refusé`)*
+2. **Porte 2 — Autorisation de l'aménagement :** En cas d'admissibilité médicale, définir les modalités précises de l'aménagement :
+   * Statut à domicile ;
+   * Horaire ;
+   * Durée ;
+   * Modalités de rémunération ;
+   * Procédures d'absence ; et
+   * Date de réexamen.
+3. **Porte 3 — Activation réseau et pointage :** Une fois autorisé :
+   1. Créer le profil d'aménagement du salarié ;
+   2. Activer l'authentification sécurisée ;
+   3. Paramétrer l'horaire approuvé ;
+   4. Activer la fonctionnalité de pointage arrivée/départ ;
+   5. Relier les heures approuvées à la paie ; et
+   6. Démarrer la journalisation d'audit.
+
+---
+
+## 6. Séparation des Systèmes
+
+L'architecture doit maintenir des environnements logiques distincts pour :
+
+```text
+Informations médicales
+        ↓ (accès restreint)
+Administration des aménagements
+        ↓ (informations opérationnelles limitées)
+Pointage
+        ↓ (heures approuvées uniquement)
+Paie
+```
+
+Cette séparation empêche la paie et les supérieurs hiérarchiques ordinaires de recevoir des informations médicales inutiles.
+
+---
+
+## 7. Contrôles Anti-Fraude et Anti-Abus
+
+Le cadre proposé doit protéger contre les abus tant du côté du salarié que de l'employeur. Les contrôles peuvent inclure :
+* Authentification multifacteurs ;
+* Relevés de temps immuables ;
+* Journaux d'audit des administrateurs ;
+* Détection des doubles pointages ;
+* Alertes de connexion inhabituelle ;
+* Corrections de temps documentées ;
+* Réexamen périodique de l'aménagement ;
+* Séparation des données médicales et de paie ; et
+* Procédures formelles de recours.
+
+Le système ne doit pas qualifier automatiquement un salarié de fraudeur du seul fait d'une anomalie. Une enquête doit avoir lieu avant toute mesure défavorable.
+
+---
+
+## 8. Fin de l'Aménagement
+
+Un aménagement peut prendre fin lorsque :
+* Sa période autorisée expire ;
+* Le salarié demande sa cessation ;
+* Le salarié ne remplit plus les critères d'admissibilité applicables ;
+* Un autre dispositif efficace est établi d'un commun accord ; ou
+* Un autre fondement légalement admissible existe.
+
+La fin de l'aménagement ne doit pas entraîner automatiquement la rupture du contrat de travail. L'employeur doit d'abord vérifier si un autre aménagement raisonnable ou une autre modalité d'emploi est disponible.
+
+---
+
+## 9. Exigence d'Examen Législatif
+
+Avant que ce modèle ne puisse devenir un programme statutaire exécutoire, les législateurs et les juristes doivent déterminer :
+1. Si la rémunération du temps consacré uniquement à l'aménagement est juridiquement admissible.
+2. Si la législation fédérale sur le temps de travail doit être modifiée.
+3. Si les législations régionales ou locales du travail doivent être modifiées.
+4. Comment le droit de la non-discrimination liée au handicap s'articule avec le programme.
+5. Si le programme doit être obligatoire ou volontaire pour les employeurs.
+6. Qui doit financer la rémunération.
+7. Comment fonctionnent les avantages sociaux du salarié.
+8. Quels critères d'admissibilité médicale doivent s'appliquer.
+9. Comment assurer la prévention de la fraude sans surveillance excessive.
+10. Si un programme pilote limité doit précéder une législation permanente.
+
+---
+
+## 10. Principe Technique Fondamental
+
+Le système proposé ne doit jamais exiger d'un salarié qu'il prétende avoir accompli un travail dont l'aménagement le dispense expressément. Le système doit plutôt identifier de manière transparente cette période comme :
+
+> **Temps d'aménagement approuvé pour la préservation de l'emploi** (*Approved Employment Preservation Accommodation Time*)
+
+L'objectif du cadre proposé n'est donc pas de déguiser un temps non productif en travail productif. Il vise à créer un statut d'emploi transparent et vérifiable que les décideurs publics puissent évaluer comme une alternative crédible à la rupture complète de la relation d'emploi.
+
+---
+
+## 11. Déclaration Politique Finale
+
+L'Aménagement pour la Préservation de l'Emploi à Domicile est proposé comme un cadre expérimental de politique d'emploi et de handicap. Son postulat central est que, dans des circonstances rigoureusement encadrées, la préservation d'une relation d'emploi peut constituer un objectif politique distinct de la maximisation de la productivité du salarié.
+
+La proposition appelle donc à des recherches visant à déterminer si un système juridiquement structuré, sécurisé, médicalement validé et conforme au droit du temps de travail peut permettre à certaines personnes admissibles de maintenir un emploi depuis leur domicile sans tâches ordinaires de production. Toute mise en œuvre requiert l'examen préalable d'avocats spécialisés en droit du travail, d'organisations de défense des droits des personnes handicapées, de professionnels des ressources humaines, de législateurs, de spécialistes de la durée du travail, d'experts en cybersécurité et des salariés concernés avant toute adoption.
