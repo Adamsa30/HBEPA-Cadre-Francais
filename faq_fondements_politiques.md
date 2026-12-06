@@ -18,11 +18,6 @@ Ce document décrit une proposition politique personnelle. Il ne crée pas un dr
 
 Le cadre proposé devra être évalué et éventuellement remanié par des juristes qualifiés en droit du handicap et en droit du travail, des chercheurs, des décideurs publics, des employeurs et des personnes handicapées avant de pouvoir devenir une loi ou une politique d'entreprise.
 
-## 16. Déclaration personnelle
-J'ai rencontré d'importantes difficultés pour m'insérer dans l'emploi conventionnel. Plutôt que de laisser cette expérience demeurer une simple épreuve personnelle, je souhaite en faire le point de départ d'une réflexion politique plus large.
-
-J'espère que les universités, les organisations de défense des droits des personnes handicapées, les employeurs et les législateurs examineront ce concept de manière critique et détermineront si une version de celui-ci peut devenir de façon responsable un élément de l'avenir des politiques de l'emploi.
-
 ## 2. Pourquoi ce concept a-t-il été créé ?
 Ce concept est né de mes difficultés à trouver un cadre d'emploi répondant à des obstacles majeurs liés aux déplacements et à l'exécution des tâches assignées conventionnelles.
 
