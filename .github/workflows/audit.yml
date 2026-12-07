@@ -1,0 +1,57 @@
+name: Audit Automatisé de Conformité, Prototypes et Garde-Fous HBEPA
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit-integrite-hbepa:
+    name: Vérifier les Prototypes Python et les Garde-Fous de Confidentialité
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Cloner le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Exécuter le prototype de validation des Portes 2 et 3
+        run: python3 porte_validation_hbepa.py
+
+      - name: Exécuter l'orchestrateur complet et vérifier la chaîne SHA-256
+        run: python3 orchestrateur_portes_hbepa.py
+
+      - name: Exécuter le démon Cron J-14 et l'effacement cryptographique
+        run: python3 cron_nettoyage_base_donnees.py
+
+      - name: Contrôler l'absence de données personnelles (Zéro PII)
+        run: |
+          python3 - << 'EOF'
+          import pathlib, re, sys
+
+          erreurs = []
+          motif_ssn = re.compile(r"\b\d{3}-\d{2}-\d{4}\b")
+
+          for chemin in pathlib.Path(".").rglob("*"):
+              if not chemin.is_file() or ".git" in chemin.parts:
+                  continue
+              texte = chemin.read_text(encoding="utf-8", errors="ignore")
+              if motif_ssn.search(texte):
+                  erreurs.append(f"Motif d'identifiant sensible détecté dans {chemin}")
+
+          if erreurs:
+              for err in erreurs:
+                  print(f"::error::{err}")
+              sys.exit(1)
+
+          print("Tous les prototypes HBEPA, chaînes d'audit SHA-256 et contrôles zéro-PII sont validés.")
+          EOF
