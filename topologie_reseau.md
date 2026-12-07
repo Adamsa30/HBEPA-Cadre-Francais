@@ -41,7 +41,7 @@ flowchart TB
     subgraph VAULT["VLAN-40 : COFFRE CLINIQUE CLOISONNÉ (10.10.40.0/24)"]
         BROKER["Courtier Binaire DPI<br/>(10.10.40.10 — Port 443 Seul)"]
         HSM["Base Clinique + Module HSM<br/>(10.10.40.50 — AES-256)"]
-        FW <-->|"Schéma Binaire Strict Uniquement<br/>({"op_verified": 1/0})"| BROKER
+        FW <-->|"Schéma Binaire Strict Uniquement<br/>op_verified = 1 ou 0"| BROKER
         BROKER <--> HSM
     end
 ```
