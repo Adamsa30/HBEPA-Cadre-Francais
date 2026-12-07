@@ -1,25 +1,34 @@
-# Registre de Suivi des Démarches Institutionnelles — France (HBEPA)
+# Registre de Suivi des Correspondances Institutionnelles et Envois Certifiés
 
-**Architecte principale :** Anna Rashae Adamina  
-**Publication de référence (Zenodo DOI) :** `10.5281/zenodo.24848159` ([https://zenodo.org/records/24848159](https://zenodo.org/records/24848159))  
-**Dépôt francophone (GitHub) :** [https://github.com/Adamsa30/HBEPA-Cadre-Francais](https://github.com/Adamsa30/HBEPA-Cadre-Francais)  
-**Portail officiel :** [https://sites.google.com/view/hbepapolicyframework/home](https://sites.google.com/view/hbepapolicyframework/home)  
-**Pétition publique (Change.org) :** [https://c.org/2cn6QHVvCb](https://c.org/2cn6QHVvCb)  
+**Expéditions Postales Certifiées et Soumissions Institutionnelles — Cadre HBEPA**  
+**Identifiant du document :** `LEDGER-MAIL-v1.2` | **Architecte principale :** Anna Rashae Adamina (Avon, Indiana, États-Unis)  
+**Série DOI Zenodo :** [`https://zenodo.org/records/24776986`](https://zenodo.org/records/24776986) (`v7.0`) | **Édition française :** [`https://zenodo.org/records/24848159`](https://zenodo.org/records/24848159)  
+**Portail politique :** [`https://sites.google.com/view/hbepapolicyframework/home`](https://sites.google.com/view/hbepapolicyframework/home) | **Dépôt francophone :** [`https://github.com/Adamsa30/HBEPA-Cadre-Francais`](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
 
-## Envois et Communications — Décembre 2026
+> **Politique stricte Zéro-PII :** Conformément aux règles `CONTRIBUTING.md` et `SECURITY_HARDENING.md`, ce registre public consigne uniquement les institutions destinataires, les dates d'envoi, les modes d'acheminement et les identifiants certifiés Docsmit. Toute adresse personnelle, numéro de téléphone, identifiant officiel ou donnée médicale est strictement exclu.
 
-| Date | Institution / Destinataire | Service / Commission | Canal et Coordonnées | Statut |
-| :--- | :--- | :--- | :--- | :--- |
-| **2026-12-04** | Zenodo (Pôle HBEPA Francophonie) | Dépôt d'archive ouverte (`Version 1.0.0.0`) | Publication DOI (`10.5281/zenodo.24848159`) | Publié et indexé (OpenAIRE) |
-| **2026-12-05** | Assemblée nationale (France) | Secrétariat de commission & Accueil général | Courriel officiel (`culture.social.sec@assemblee-nationale.fr`, `infos@assemblee-nationale.fr`) | Envoyé (02h10 EST) |
-| **2026-12-05** | Sénat (France) | Commission des affaires sociales (Droit du travail & Handicap) | Courriel officiel (`d.bonnet@senat.fr`, `z.gelin@senat.fr`, `s.naveau@senat.fr`, `c.chaffard-leonardi@senat.fr`, `cellule-internet@senat.fr`) | Envoyé (02h21 EST) |
-| **2026-12-05** | APF France handicap | Relations internationales / ONU & Délégation de Paris | Courriel officiel (`farbod.khansari@apf.asso.fr`, `dd.75@apf.asso.fr`) | Envoyé (04h39 EST) |
-| **2026-12-05** | LADAPT | Siège national & Direction Paris (`LADAPT 75`) | Courriel officiel (`info@ladapt.net`, `direction.ladapt75@ladapt.net`) | Envoyé (04h43 EST) |
-| **2026-12-05** | Droit Pluriel | Accès au droit et handicap (Contact général) | Courriel officiel (`contact@droitpluriel.fr`) | Envoyé (04h48 EST) |
-| **2026-12-05** | Collectif Français du Handicap Visuel | Association nationale (Paris 7e) | Courriel officiel (`contact@handicapvisuel.fr`) | Envoyé (04h51 EST) |
-| **2026-12-05** | Agefiph | Partenariats & Relations institutionnelles (`75 Paris`) | Formulaire officiel (`agefiph.fr`, dossier `f5fe586421` + PDF joint) | Confirmé (05h20 EST / 11h19 Paris) |
-| **2026-12-05** | Unapei | Unapei & Entreprises, Accueil public & URAPEI Île-de-France | Courriel officiel (`unapeietentreprises@unapei.org`, `public@unapei.org`, `eric.beasse@urapei-idf.org`) | Envoyé (05h30 EST) |
-| **2026-12-05** | Université Paris-Saclay | Mission Handicap Personnels (`Claire Crinon`) | Courriel officiel (`personnel.handicap@universite-paris-saclay.fr`, `claire.crinon@universite-paris-saclay.fr`) | Envoyé (05h49 EST) |
-| **2026-12-05** | Travail & Partage (Paris 13e) | Entreprise adaptée & Inclusion professionnelle | Courriel officiel (`contact@travail-partage.org`) | Envoyé (05h53 EST) |
-| **2026-12-05** | MDPH de Paris | Maison départementale des personnes handicapées | Courriel officiel (`contact@mdph.paris.fr`) | Envoyé (06h02 EST) |
-| **2026-12-05** | APF France handicap | Relations internationales / ONU & Délégation de Paris | Courriel officiel (`farbod.khansari@apf.asso.fr`, `dd.75@apf.asso.fr`) | Envoyé (04h39 EST) + Liens (13h53 EST) ; retour prévu le 07/12 |
+---
+
+## 1. Registre des Envois Postaux Certifiés et Transmissions Électroniques (2026)
+
+| Date | Institution et bureau destinataire | Juridiction / Ville | Canal et identifiant certifié | Contenu du dossier transmis | Statut |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| **2026-08-31** | **Special Needs Alliance** (`info@specialneedsalliance.org`) | Réseau national de droit du handicap | Transmission électronique | Proposition du cadre HBEPA et spécification technique (32 pages) | **Transmis** |
+| **2026-09-01** | **La Maison-Blanche** (`Domestic Policy Council & OMB`) | Washington, DC (`20500`) | **Docsmit ID `1587479`** (`USPS Priority Mail avec signature`) | Dossier exécutif complet et architecture technique de référence (67 pages) | **Expédié** |
+| **2026-09-01** | **Special Needs Alliance** | Mount Sinai, NY (`11766`) | **Docsmit ID `1590562`** (`USPS First Class, #10`) | Note politique imprimée d'accompagnement et dossier de référence (2 pages) | **Expédié** |
+| **2026-11-01** | **Municipalité de Brownsburg** (`Coordinateur ADA`) | Brownsburg, IN (`46112`) | **Docsmit ID `1722084`** (`USPS First Class, #10`) | Référence municipale d'aménagement raisonnable ADA Titre II (`Annexe B`) | **Expédié (`2026-11-02`)** |
+| **2026-11-01** | **Département de l'Intérieur des États-Unis** | Washington, DC (`20240`) | **Docsmit ID `1722085`** (`USPS First Class, #10`) | Soumission fédérale de référence sur l'aménagement raisonnable (`Formulaire DI-6513`) | **Expédié (`2026-11-06`)** |
+| **2026-11-03** | **IU Health Primary Care — Avon** | Avon, IN (`46123`) | **Docsmit ID `1723079`** (`USPS First Class, #10`) | Demande d'évaluation du cadre clinique de validation Porte 1 (2 pages) | **Expédié (`2026-11-05`)** |
+| **2026-11-03** | **IU Health Primary Care — West Hospital** | Avon, IN (`46123`) | **Docsmit ID `1723080`** (`USPS First Class, #10`) | Demande d'évaluation du cadre clinique de validation Porte 1 (2 pages) | **Expédié (`2026-11-05`)** |
+| **2026-12-03** | **Représentant fédéral Jim Baird** (`IN-04`) | Danville, IN (`46122`) | **Docsmit ID `1739975`** (`USPS First Class, #10`) | Dossier législatif de 4 pages (lettre + projet de *Loi HBEPA* en 3 pages) | **Expédié (`2026-12-05`)** |
+| **2026-12-07** | **Sénateur fédéral Jim Banks** (`Indiana`) | Fort Wayne, IN (`46802`) | **Docsmit ID `1740451`** (`USPS First Class, #10`) | Lettre exécutive de présentation et liens officiels HBEPA (1 page) | **Accepté (`2026-12-07`)** |
+| **2026-12-07** | **Sénateur fédéral Todd Young** (`Indiana`) | Indianapolis, IN (`46240`) | **Docsmit ID `1740460`** (`USPS First Class, #10`) | Lettre exécutive de présentation et liens officiels HBEPA (1 page) | **Accepté (`2026-12-07`)** |
+
+---
+
+## 2. Références Croisées et Diffusion Francophone
+
+* **Publication Zenodo principale (`v7.0`) :** [`https://zenodo.org/records/24776986`](https://zenodo.org/records/24776986)
+* **Publication Zenodo (Édition française) :** [`https://zenodo.org/records/24848159`](https://zenodo.org/records/24848159)
+* **Pétition publique francophone (`Change.org`) :** [`https://c.org/2cn6QHVvCb`](https://c.org/2cn6QHVvCb)
+* **Registre anglophone principal :** [`mailroom_status_ledger.md`](https://github.com/Adamsa30/HBEPA-Cadre-Francais)
