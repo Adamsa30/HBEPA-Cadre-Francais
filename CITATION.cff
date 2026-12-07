@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Si vous citez ou référencez le cadre Aménagement pour la Préservation de l'Emploi à Domicile (HBEPA), les projets de textes législatifs ou l'architecture de référence, veuillez utiliser les métadonnées ci-dessous."
+type: software
+title: "Aménagement pour la Préservation de l'Emploi à Domicile (HBEPA) : Cadre Politique Proposé et Architecture Technique de Référence"
+version: "7.0"
+date-released: 2026-12-07
+url: "https://github.com"
+repository-code: "https://github.com"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.24776986
+authors:
+  - family-names: Adamina
+    given-names: Anna Rashae
+    city: Avon
+    region: Indiana
+    country: US
+keywords:
+  - aménagement du travail
+  - maintien dans l'emploi
+  - télétravail et handicap
+  - architecture Zero-Trust
+  - conformité RGPD et HIPAA
+  - anti-surveillance
+  - HBEPA
+preferred-citation:
+  type: report
+  title: "Aménagement pour la Préservation de l'Emploi à Domicile (HBEPA) : Cadre Politique Proposé et Architecture Technique de Référence"
+  version: "7.0"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24776986
+  url: "https://zenodo.org"
+  authors:
+    - family-names: Adamina
+      given-names: Anna Rashae
