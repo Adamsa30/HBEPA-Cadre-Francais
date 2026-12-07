@@ -1,7 +1,7 @@
 # Annonce Officielle de Publication : Suite de Référence HBEPA v7.0
 
 **Date de publication :** Décembre 2026 | **Architecte principale :** Anna Rashae Adamina (Avon, Indiana, États-Unis)  
-**DOI Zenodo principal (v7.0) :** [`10.5281/zenodo.24776986`](https://zenodo.org/records/24278485) | **Édition française :** [`10.5281/zenodo.24848159`](https://zenodo.org/records/24848159) | **Concept :** `24218017`  
+**DOI Zenodo principal (v7.0) :** [`10.5281/zenodo.24776986`](https://zenodo.org/records/24776986) | **Édition française :** [`10.5281/zenodo.24848159`](https://zenodo.org/records/24848159) | **Concept :** `24218017`  
 **Dépôts bilingues :** [Adamsa30/HBEPA-Framework](https://github.com/Adamsa30/HBEPA-Framework) (Anglais) • [Adamsa30/HBEPA-Cadre-Francais](https://github.com/Adamsa30/HBEPA-Cadre-Francais) (Français)
 
 ---
