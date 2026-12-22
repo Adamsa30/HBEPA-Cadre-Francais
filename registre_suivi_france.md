@@ -46,6 +46,8 @@
 
 * **Publication Zenodo principale (`v7.0`) :** [`https://zenodo.org/records/24776986`](https://zenodo.org/records/24776986)
 * **Formulaire législatif modèle (`Zenodo v4.0`) :** [`https://zenodo.org/records/24777602`](https://zenodo.org/records/24777602)
-* **Publication Zenodo (Édition française) :** [`https://zenodo.org/records/24848159`](https://zenodo.org/records/24848159)
+* **Loi de légalisation HBEPA — Projet législatif modèle (`HBEPA-STAT-2026-V1`, Édition française) :** [`https://zenodo.org/records/25529642`](https://zenodo.org/records/25529642) (`DOI concept : 10.5281/zenodo.25529641`)
+* **FAQ de conformité juridique et protection contre la fraude salariale (`HBEPA-SAFEHARBOR-FAQ-V1`, Édition française) :** [`https://zenodo.org/records/25529925`](https://zenodo.org/records/25529925) (`DOI concept : 10.5281/zenodo.25529924`)
+* **Publication Zenodo (Édition française) :** [`https://zenodo.org/communities/hbepa-francophonie/`](https://zenodo.org/communities/hbepa-francophonie/)
 * **Pétition publique francophone (`Change.org`) :** [`https://c.org/2cn6QHVvCb`](https://c.org/2cn6QHVvCb)
 * **Registre anglophone principal :** [`mailroom_status_ledger.md`](https://github.com/Adamsa30/HBEPA-Framework/blob/main/mailroom_status_ledger.md)
