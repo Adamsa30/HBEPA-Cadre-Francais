@@ -71,6 +71,13 @@
 | [`registre_campagne_patroncity.md`](registre_campagne_patroncity.md) | Dossier de campagne civique et de plaidoyer politique |
 | [`registre_suivi_france.md`](registre_suivi_france.md) | Journal de suivi des correspondances institutionnelles et soumissions francophones |
 
+### Statutory Legalization & Safe-Harbor Blueprints (`December 22, 2026`)
+
+| Document Title | Reference ID | Zenodo DOI | Summary |
+| :--- | :---: | :---: | :--- |
+| **HBEPA Legalization Act — Model Legislative Blueprint** | `HBEPA-STAT-2026-V1` | [![DOI](https://zenodo.org/records/25529642)](https://zenodo.org/records/25529642) | Codifies `HBEPA-PRES`, `FLSA`/`ADA` statutory alignment, refundable employer tax credits (`25%–50%`), and mandatory non-termination guardrails (`Concept DOI: 10.5281/zenodo.25528266`). |
+| **Time-Theft & Payroll-Fraud Safe Harbor FAQ** | `HBEPA-SAFEHARBOR-FAQ-V1` | [![DOI](https://zenodo.org/records/25529925)](https://zenodo.org/records/25529925) | Compliance defense guide distinguishing unauthorized time falsification from bilateral `Form HBEPA-101` / `HBEPA-PRES` presence under `29 C.F.R. § 785.15` (*"engaged to wait"*) and `Ind. Code § 22-2-5`. |
+
 ---
 
 ## Citation Académique Normalisée
