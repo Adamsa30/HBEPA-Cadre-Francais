@@ -51,3 +51,5 @@
 * **Publication Zenodo (Édition française) :** [`https://zenodo.org/communities/hbepa-francophonie/`](https://zenodo.org/communities/hbepa-francophonie/)
 * **Pétition publique francophone (`Change.org`) :** [`https://c.org/2cn6QHVvCb`](https://c.org/2cn6QHVvCb)
 * **Registre anglophone principal :** [`mailroom_status_ledger.md`](https://github.com/Adamsa30/HBEPA-Framework/blob/main/mailroom_status_ledger.md)
+* **Loi de 2026 sur la préservation de l'emploi à domicile et le maintien de la main-d'œuvre — Projet législatif modèle (`119e Congrès, 2e sess.`, Édition française) :** [`https://zenodo.org/records/25536887`](https://zenodo.org/records/25536887)
+* **Feuille de route de mise en œuvre et note d'information opérationnelle (`HBEPA-ROADMAP-V1`, Édition française) :** [`https://zenodo.org/records/25537268`](https://zenodo.org/records/25537268)
