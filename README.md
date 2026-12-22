@@ -71,12 +71,14 @@
 | [`registre_campagne_patroncity.md`](registre_campagne_patroncity.md) | Dossier de campagne civique et de plaidoyer politique |
 | [`registre_suivi_france.md`](registre_suivi_france.md) | Journal de suivi des correspondances institutionnelles et soumissions francophones |
 
-### Projets Législatifs Modèles et Clauses de Protection Juridique (`22 décembre 2026`)
+### Projets Législatifs Modèles, Feuille de Route et Clauses de Protection Juridique (`22 décembre 2026`)
 
 | Titre du document | Référence | DOI Zenodo | Résumé |
 | :--- | :---: | :---: | :--- |
 | **Loi de légalisation de l'aménagement HBEPA — Projet législatif modèle** | `HBEPA-STAT-2026-V1` | [`10.5281/zenodo.25529642`](https://zenodo.org/records/25529642) | Codifie le temps d'aménagement `HBEPA-PRES`, les crédits d'impôt employeurs (`25 %–50 %`), l'isolation médicale `VLAN-40` et les garanties contre le licenciement automatisé (`DOI concept : 10.5281/zenodo.25529641`). |
 | **FAQ de conformité juridique et de protection contre la fraude salariale** | `HBEPA-SAFEHARBOR-FAQ-V1` | [`10.5281/zenodo.25529925`](https://zenodo.org/records/25529925) | Guide de protection juridique (« safe harbor ») distinguant la falsification illicite du temps de travail de la présence autorisée sous accord bilatéral `Formulaire HBEPA-101` / `HBEPA-PRES`. |
+| **Loi de 2026 sur la préservation de l'emploi à domicile et le maintien de la main-d'œuvre** | `119e Congrès, 2e sess.` | [`10.5281/zenodo.25536887`](https://zenodo.org/records/25536887) | Texte législatif modèle modifiant le titre I de l'`ADA` (`Art. 102A`) et le `FLSA` (`Art. 3(o)`), instaurant un programme pilote de 12 mois et un crédit d'impôt employeur de `35 %`. |
+| **Feuille de route de mise en œuvre et note d'information opérationnelle** | `HBEPA-ROADMAP-V1` | [`10.5281/zenodo.25537268`](https://zenodo.org/records/25537268) | Guide à double voie présentant le parrainage législatif (`Voie A`), l'adoption volontaire en entreprise via les `Formulaires 101/303/505` (`Voie B`) et les dispositifs juridiques existants. |
 
 ---
 
