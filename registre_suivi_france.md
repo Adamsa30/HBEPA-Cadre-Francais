@@ -22,7 +22,7 @@
 | **2026-11-03** | **IU Health Primary Care — West Hospital** | Avon, IN (`46123`) | **Docsmit ID `1723080`** (`USPS First Class, #10`) | Demande d'évaluation du cadre clinique de validation Porte 1 (2 pages) | **Expédié (`2026-11-05`)** |
 | **2026-12-03** | **Représentant fédéral Jim Baird** (`IN-04`) | Danville, IN (`46122`) | **Docsmit ID `1739975`** (`USPS: 00270200802247039462`) | Dossier législatif de 4 pages (lettre + projet de *Loi HBEPA* en 3 pages) | **Reçu — Réunion fixée (`2026-12-18`)** |
 | **2026-12-07** | **Chambre des représentants de l'Indiana** (`District 40`) | Indianapolis, IN (`46204`) | **Docsmit ID `1740433`** (`USPS: 00270200802247131697`) | Lettre exécutive signée et liens officiels HBEPA (1 page) | **Livré USPS (`2026-12-12`)** |
-| **2026-12-07** | **Sénateur fédéral Jim Banks** (`Indiana`) | Fort Wayne, IN (`46802`) | **Docsmit ID `1740451`** (`USPS: 00270200802247130925`) | Lettre exécutive de présentation et liens officiels HBEPA (1 page) | **Arrivé au bureau postal (`2026-12-12`)** |
+| **2026-12-07** | **Sénateur fédéral Jim Banks** (`Indiana`) | Fort Wayne, IN (`46802`) | **Docsmit ID `1740451`** (`USPS: 00270200802247130925`) | Lettre exécutive de présentation et liens officiels HBEPA (1 page) | **Livré USPS (`2026-12-14`)** |
 | **2026-12-07** | **Sénateur fédéral Todd Young** (`Indiana`) | Indianapolis, IN (`46240`) | **Docsmit ID `1740460`** (`USPS: 00270200802247131105`) | Lettre exécutive signée et liens officiels HBEPA (1 page) | **Livré USPS (`2026-12-12`)** |
 
 ---
