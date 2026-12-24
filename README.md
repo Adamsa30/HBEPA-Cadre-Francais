@@ -79,6 +79,7 @@
 | **FAQ de conformité juridique et de protection contre la fraude salariale** | `HBEPA-SAFEHARBOR-FAQ-V1` | [`10.5281/zenodo.25529925`](https://zenodo.org/records/25529925) | Guide de protection juridique (« safe harbor ») distinguant la falsification illicite du temps de travail de la présence autorisée sous accord bilatéral `Formulaire HBEPA-101` / `HBEPA-PRES`. |
 | **Loi de 2026 sur la préservation de l'emploi à domicile et le maintien de la main-d'œuvre** | `119e Congrès, 2e sess.` | [`10.5281/zenodo.25536887`](https://zenodo.org/records/25536887) | Texte législatif modèle modifiant le titre I de l'`ADA` (`Art. 102A`) et le `FLSA` (`Art. 3(o)`), instaurant un programme pilote de 12 mois et un crédit d'impôt employeur de `35 %`. |
 | **Feuille de route de mise en œuvre et note d'information opérationnelle** | `HBEPA-ROADMAP-V1` | [`10.5281/zenodo.25537268`](https://zenodo.org/records/25537268) | Guide à double voie présentant le parrainage législatif (`Voie A`), l'adoption volontaire en entreprise via les `Formulaires 101/303/505` (`Voie B`) et les dispositifs juridiques existants. |
+* **Architecture système et flux de données :** [`ARCHITECTURE.md`](ARCHITECTURE.md) — Spécification complète de l'entrée sécurisée mTLS 1.3, de la journalisation d'audit SIEM/WORM, de la transmission cloisonnée SIRH/Paie et de la frontière clinique sans données médicales.
 
 ---
 
