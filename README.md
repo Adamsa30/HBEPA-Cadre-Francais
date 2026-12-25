@@ -81,6 +81,16 @@
 | **Feuille de route de mise en œuvre et note d'information opérationnelle** | `HBEPA-ROADMAP-V1` | [`10.5281/zenodo.25537268`](https://zenodo.org/records/25537268) | Guide à double voie présentant le parrainage législatif (`Voie A`), l'adoption volontaire en entreprise via les `Formulaires 101/303/505` (`Voie B`) et les dispositifs juridiques existants. |
 * **Architecture système et flux de données :** [`ARCHITECTURE.md`](ARCHITECTURE.md) — Spécification complète de l'entrée sécurisée mTLS 1.3, de la journalisation d'audit SIEM/WORM, de la transmission cloisonnée SIRH/Paie et de la frontière clinique sans données médicales.
 
+### Sensibilisation des collectivités locales et municipales (25 décembre 2026)
+
+| Date | Destinataire / Bureau | Contact / Canal | Contenu de la soumission | Statut |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | **Conseil municipal d'Avon** (D. Lowden, J. Puckett, S. Eisenbarth, R. Pope, G. Zusan) | Courriel (`avonindiana.gov`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 20 EST) |
+| 2026-12-25 | **Conseil municipal de Danville** (D. Potter, B. Doub, G. Irby, M. Chatham, C. Gearld) | Courriel (`danvillein.gov`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 27 EST) |
+| 2026-12-25 | **Conseil municipal et de comté d'Indianapolis** (M. Lewis, J. Barth, J. Evans, R. Allen, D. Boots, A. Nielsen, J. Brown, K. Graves, L. Robinson, R. Gibson, C. Perkins) | Courriel (`indy.gov` + `City-County.Council@indy.gov`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 32 EST) ; réponses automatiques enregistrées (Dist. 8 et 13) |
+| 2026-12-25 | **Bureau du maire d'Indianapolis Joe Hogsett** | Courriel (`info@joehogsett.com`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 34 EST) |
+| 2026-12-25 | **Conseil d'Indianapolis — Suivi direct** (Conseiller J. Brown, Dist. 13 ; Conseiller R. Gibson, Dist. 8) | Courriel (`jesse@jesseforindy.com`, `rongibson.indy@gmail.com`) | Suivi direct avec Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 41 EST) |
+
 ---
 
 ## Citation Académique Normalisée
