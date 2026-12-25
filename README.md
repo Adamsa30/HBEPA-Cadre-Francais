@@ -90,6 +90,7 @@
 | 2026-12-25 | **Conseil municipal et de comté d'Indianapolis** (M. Lewis, J. Barth, J. Evans, R. Allen, D. Boots, A. Nielsen, J. Brown, K. Graves, L. Robinson, R. Gibson, C. Perkins) | Courriel (`indy.gov` + `City-County.Council@indy.gov`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 32 EST) ; réponses automatiques enregistrées (Dist. 8 et 13) |
 | 2026-12-25 | **Bureau du maire d'Indianapolis Joe Hogsett** | Courriel (`info@joehogsett.com`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 34 EST) |
 | 2026-12-25 | **Conseil d'Indianapolis — Suivi direct** (Conseiller J. Brown, Dist. 13 ; Conseiller R. Gibson, Dist. 8) | Courriel (`jesse@jesseforindy.com`, `rongibson.indy@gmail.com`) | Suivi direct avec Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (04 h 41 EST) |
+| 2026-12-25 | **Association des anciens membres du Congrès (FMC)** (P. Weichlein, S. Schleidt, L. Harbison, P. Egenhofer, T. Baker, N. Kondo, E. Ardagna) | Courriel (`usafmc.org`) | Pôle officiel HBEPA, DOI Zenodo (`24278485`), dépôt GitHub, pétition Change.org | Envoyé (05 h 00 EST) |
 
 ---
 
